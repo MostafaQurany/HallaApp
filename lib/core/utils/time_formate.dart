@@ -4,8 +4,8 @@ class TimeFormate {
     DateTime date = dateString;
     final date2 = DateTime.now();
     final difference = date2.difference(date);
-    
-    // notification for year , mounth and day and now 
+
+    // notification for year , mounth and day and now
     if (difference.inDays > 100) {
       return '${date.day}/${date.month}/${date.year}';
     } else if (difference.inDays > 30) {

@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 class JobSearchBar extends StatefulWidget {
   final Function(String jobTag, double distance) onSearch;
 
-  const JobSearchBar({Key? key, required this.onSearch}) : super(key: key);
+  const JobSearchBar({super.key, required this.onSearch});
 
   @override
   _JobSearchBarState createState() => _JobSearchBarState();

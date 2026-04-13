@@ -201,9 +201,6 @@ class _$ContactStateCopyWithImpl<$Res, $Val extends ContactState>
   final $Val _value;
   // ignore: unused_field
   final $Res Function($Val) _then;
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -220,9 +217,6 @@ class __$$InitialImplCopyWithImpl<$Res>
   __$$InitialImplCopyWithImpl(
       _$InitialImpl _value, $Res Function(_$InitialImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -454,9 +448,6 @@ class __$$AddContactSuccessImplCopyWithImpl<$Res>
   __$$AddContactSuccessImplCopyWithImpl(_$AddContactSuccessImpl _value,
       $Res Function(_$AddContactSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -688,9 +679,6 @@ class __$$AddContactLoadingImplCopyWithImpl<$Res>
   __$$AddContactLoadingImplCopyWithImpl(_$AddContactLoadingImpl _value,
       $Res Function(_$AddContactLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -923,9 +911,6 @@ class __$$AddContactListSuccessImplCopyWithImpl<$Res>
   __$$AddContactListSuccessImplCopyWithImpl(_$AddContactListSuccessImpl _value,
       $Res Function(_$AddContactListSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -1159,9 +1144,6 @@ class __$$AddContactListLoadingImplCopyWithImpl<$Res>
   __$$AddContactListLoadingImplCopyWithImpl(_$AddContactListLoadingImpl _value,
       $Res Function(_$AddContactListLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -1394,9 +1376,6 @@ class __$$DeleteContactSuccessImplCopyWithImpl<$Res>
   __$$DeleteContactSuccessImplCopyWithImpl(_$DeleteContactSuccessImpl _value,
       $Res Function(_$DeleteContactSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -1629,9 +1608,6 @@ class __$$DeleteContactLoadingImplCopyWithImpl<$Res>
   __$$DeleteContactLoadingImplCopyWithImpl(_$DeleteContactLoadingImpl _value,
       $Res Function(_$DeleteContactLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -1866,9 +1842,6 @@ class __$$GetContactListStreamLoadingImplCopyWithImpl<$Res>
       _$GetContactListStreamLoadingImpl _value,
       $Res Function(_$GetContactListStreamLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -2107,8 +2080,6 @@ class __$$GetContactListStreamSuccessImplCopyWithImpl<$Res>
       $Res Function(_$GetContactListStreamSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2148,9 +2119,7 @@ class _$GetContactListStreamSuccessImpl implements GetContactListStreamSuccess {
   @override
   int get hashCode => Object.hash(runtimeType, streamer);
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$GetContactListStreamSuccessImplCopyWith<_$GetContactListStreamSuccessImpl>
@@ -2354,10 +2323,7 @@ abstract class GetContactListStreamSuccess implements ContactState {
       _$GetContactListStreamSuccessImpl;
 
   Stream<BoxEvent> get streamer;
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$GetContactListStreamSuccessImplCopyWith<_$GetContactListStreamSuccessImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -2378,9 +2344,6 @@ class __$$GetContactListSyncLoadingImplCopyWithImpl<$Res>
       _$GetContactListSyncLoadingImpl _value,
       $Res Function(_$GetContactListSyncLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -2618,8 +2581,6 @@ class __$$GetContactListSyncSuccessImplCopyWithImpl<$Res>
       $Res Function(_$GetContactListSyncSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2666,9 +2627,7 @@ class _$GetContactListSyncSuccessImpl implements GetContactListSyncSuccess {
   int get hashCode => Object.hash(
       runtimeType, const DeepCollectionEquality().hash(_contactList));
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$GetContactListSyncSuccessImplCopyWith<_$GetContactListSyncSuccessImpl>
@@ -2872,10 +2831,7 @@ abstract class GetContactListSyncSuccess implements ContactState {
       _$GetContactListSyncSuccessImpl;
 
   List<Contact> get contactList;
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$GetContactListSyncSuccessImplCopyWith<_$GetContactListSyncSuccessImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -2898,8 +2854,6 @@ class __$$GetContactListSuccessImplCopyWithImpl<$Res>
       $Res Function(_$GetContactListSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2946,9 +2900,7 @@ class _$GetContactListSuccessImpl implements GetContactListSuccess {
   int get hashCode => Object.hash(
       runtimeType, const DeepCollectionEquality().hash(_contactList));
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$GetContactListSuccessImplCopyWith<_$GetContactListSuccessImpl>
@@ -3152,10 +3104,7 @@ abstract class GetContactListSuccess implements ContactState {
       _$GetContactListSuccessImpl;
 
   List<Contact> get contactList;
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$GetContactListSuccessImplCopyWith<_$GetContactListSuccessImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -3175,9 +3124,6 @@ class __$$GetContactListLoadingImplCopyWithImpl<$Res>
   __$$GetContactListLoadingImplCopyWithImpl(_$GetContactListLoadingImpl _value,
       $Res Function(_$GetContactListLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -3416,8 +3362,6 @@ class __$$AddContactListToOfflineSuccessImplCopyWithImpl<$Res>
       $Res Function(_$AddContactListToOfflineSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3465,9 +3409,7 @@ class _$AddContactListToOfflineSuccessImpl
   int get hashCode => Object.hash(
       runtimeType, const DeepCollectionEquality().hash(_contactIdsList));
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$AddContactListToOfflineSuccessImplCopyWith<
@@ -3672,10 +3614,7 @@ abstract class AddContactListToOfflineSuccess implements ContactState {
       final List<String> contactIdsList) = _$AddContactListToOfflineSuccessImpl;
 
   List<String> get contactIdsList;
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$AddContactListToOfflineSuccessImplCopyWith<
           _$AddContactListToOfflineSuccessImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -3701,8 +3640,6 @@ class __$$GetContactListFromOfflineSuccessImplCopyWithImpl<$Res>
       $Res Function(_$GetContactListFromOfflineSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3751,9 +3688,7 @@ class _$GetContactListFromOfflineSuccessImpl
   int get hashCode => Object.hash(
       runtimeType, const DeepCollectionEquality().hash(_contactIdsList));
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$GetContactListFromOfflineSuccessImplCopyWith<
@@ -3959,10 +3894,7 @@ abstract class GetContactListFromOfflineSuccess implements ContactState {
       _$GetContactListFromOfflineSuccessImpl;
 
   List<String> get contactIdsList;
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$GetContactListFromOfflineSuccessImplCopyWith<
           _$GetContactListFromOfflineSuccessImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -3985,9 +3917,6 @@ class __$$ClearOfflineContactListSuccessImplCopyWithImpl<$Res>
       _$ClearOfflineContactListSuccessImpl _value,
       $Res Function(_$ClearOfflineContactListSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -4222,9 +4151,6 @@ class __$$OfflineLoadingImplCopyWithImpl<$Res>
   __$$OfflineLoadingImplCopyWithImpl(
       _$OfflineLoadingImpl _value, $Res Function(_$OfflineLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -4459,8 +4385,6 @@ class __$$ContactFailureImplCopyWithImpl<$Res>
       _$ContactFailureImpl _value, $Res Function(_$ContactFailureImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4499,9 +4423,7 @@ class _$ContactFailureImpl implements ContactFailure {
   @override
   int get hashCode => Object.hash(runtimeType, error);
 
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$ContactFailureImplCopyWith<_$ContactFailureImpl> get copyWith =>
@@ -4704,10 +4626,7 @@ abstract class ContactFailure implements ContactState {
   const factory ContactFailure(final String error) = _$ContactFailureImpl;
 
   String get error;
-
-  /// Create a copy of ContactState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$ContactFailureImplCopyWith<_$ContactFailureImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

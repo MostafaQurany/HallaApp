@@ -31,9 +31,9 @@ class NotificationsScreenState extends State<NotificationsScreen> {
   void _onScroll() {
     if (_scrollController.position.pixels ==
         _scrollController.position.maxScrollExtent) {
-      context
-          .read<NotificationCubit>()
-          .fetchMoreNotifications(context.read<UserCubit>().user!.id);
+      final user = context.read<UserCubit>().user;
+      if (user == null) return;
+      context.read<NotificationCubit>().fetchMoreNotifications(user.id);
     }
   }
 
@@ -41,17 +41,22 @@ class NotificationsScreenState extends State<NotificationsScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Notifications'),
+        title: const Text('Notifications'),
         centerTitle: true,
       ),
       body: BlocBuilder<NotificationCubit, NotificationState>(
         builder: (context, state) {
+          final user = context.read<UserCubit>().user;
+          if (user == null) {
+            return const Center(child: Text('Please log in to see notifications'));
+          }
+
           return state.when(
             initial: () {
               context.read<NotificationCubit>().fetchInitialNotifications(
-                    context.read<UserCubit>().user!.id,
+                    user.id,
                   );
-              return Center(child: CircularProgressIndicator());
+              return const Center(child: CircularProgressIndicator());
             },
             loading: () => Center(child: CircularProgressIndicator()),
             loaded: (notifications, hasMore) {

@@ -2,22 +2,28 @@ import 'dart:async';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:halla/core/common/presentation/cubit/user/user_cubit.dart';
 import 'package:internet_connection_checker/internet_connection_checker.dart';
 
 part 'network_cubit.freezed.dart';
 part 'network_state.dart';
 
 class NetworkCubit extends Cubit<NetworkState> {
-  final UserCubit _userCubit;
   final InternetConnectionChecker connectionChecker;
   late StreamSubscription<InternetConnectionStatus> _connectivitySubscription;
   bool? lastConnection;
   bool? currentConnection;
 
-  NetworkCubit(this._userCubit)
+  NetworkCubit()
       : connectionChecker = InternetConnectionChecker.createInstance(
-          slowConnectionConfig: SlowConnectionConfig(),
+          checkInterval: const Duration(seconds: 5),
+          addresses: [
+            AddressCheckOption(
+              uri: Uri.parse('https://google.com'), // Google
+            ),
+            AddressCheckOption(
+              uri: Uri.parse('https://cloudflare.com'), // Cloudflare
+            ),
+          ],
         ),
         super(const NetworkState.initial()) {
     _listenToNetworkChanges();
@@ -34,7 +40,7 @@ class NetworkCubit extends Cubit<NetworkState> {
             break;
           case InternetConnectionStatus.disconnected:
           case InternetConnectionStatus.slow:
-            currentConnection = false;
+            currentConnection = true;
             _emitConnectionState();
             break;
         }

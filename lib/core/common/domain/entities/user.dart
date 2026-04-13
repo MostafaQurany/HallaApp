@@ -97,18 +97,21 @@ class User extends HiveObject {
 
   factory User.fromMap(Map<String, dynamic> map) {
     return User(
-      id: map['id'] as String,
-      email: map['email'] as String,
-      fullName: map['fullName'] as String,
-      primePhone: map['primePhone'] as String,
-      dateOfBirth: map['dateOfBirth'] as String,
-      nationality: map['nationality'] as String,
-      imageUrl: map['imageUrl'] as String,
-      pinCode: map['pinCode'] as String,
-      socialMedia:
-          SocialMedia.fromMap(map['socialMedia'] as Map<String, dynamic>),
-      company: Company.fromMap(map['company'] as Map<String, dynamic>),
-      isGuest: map['isGuest'] as bool,
+      id: map['id'] as String? ?? '',
+      email: map['email'] as String? ?? '',
+      fullName: map['fullName'] as String? ?? '',
+      primePhone: map['primePhone'] as String? ?? '',
+      dateOfBirth: map['dateOfBirth'] as String? ?? '',
+      nationality: map['nationality'] as String? ?? '',
+      imageUrl: map['imageUrl'] as String? ?? '',
+      pinCode: map['pinCode'] as String? ?? '',
+      socialMedia: map['socialMedia'] != null
+          ? SocialMedia.fromMap(map['socialMedia'] as Map<String, dynamic>)
+          : SocialMedia(),
+      company: map['company'] != null
+          ? Company.fromMap(map['company'] as Map<String, dynamic>)
+          : Company(),
+      isGuest: map['isGuest'] as bool? ?? false,
       phones: (map['phones'] as List<dynamic>? ?? [])
           .map((e) => e as String)
           .toList(),
@@ -118,12 +121,17 @@ class User extends HiveObject {
       favoriteCategories: (map['favoriteCategories'] as List<dynamic>? ?? [])
           .map((e) => e as String)
           .toList(),
-      ratingAverage: map['ratingAverage'],
+      ratingAverage: map['ratingAverage'] as DocumentReference?,
       jobTitles: (map['jobTitles'] as List<dynamic>? ?? [])
           .map((e) => e as String)
           .toList(),
-      location: GeoPoint(map['latitude'], map['longitude']),
-      workRangeLocation: map['workRangeLocation'],
+      location: (map['latitude'] != null && map['longitude'] != null)
+          ? GeoPoint(
+              (map['latitude'] as num).toDouble(),
+              (map['longitude'] as num).toDouble(),
+            )
+          : null,
+      workRangeLocation: map['workRangeLocation'] as int?,
     );
   }
 
@@ -131,4 +139,46 @@ class User extends HiveObject {
 
   factory User.fromJson(String source) =>
       User.fromMap(json.decode(source) as Map<String, dynamic>);
+
+  User copyWith({
+    String? id,
+    String? email,
+    String? fullName,
+    String? primePhone,
+    String? dateOfBirth,
+    String? nationality,
+    String? imageUrl,
+    String? pinCode,
+    List<String>? phones,
+    List<String>? nfcList,
+    SocialMedia? socialMedia,
+    Company? company,
+    bool? isGuest,
+    List<String>? favoriteCategories,
+    DocumentReference? ratingAverage,
+    List<String>? jobTitles,
+    GeoPoint? location,
+    int? workRangeLocation,
+  }) {
+    return User(
+      id: id ?? this.id,
+      email: email ?? this.email,
+      fullName: fullName ?? this.fullName,
+      primePhone: primePhone ?? this.primePhone,
+      dateOfBirth: dateOfBirth ?? this.dateOfBirth,
+      nationality: nationality ?? this.nationality,
+      imageUrl: imageUrl ?? this.imageUrl,
+      pinCode: pinCode ?? this.pinCode,
+      phones: phones ?? this.phones,
+      nfcList: nfcList ?? this.nfcList,
+      socialMedia: socialMedia ?? this.socialMedia,
+      company: company ?? this.company,
+      isGuest: isGuest ?? this.isGuest,
+      favoriteCategories: favoriteCategories ?? this.favoriteCategories,
+      ratingAverage: ratingAverage ?? this.ratingAverage,
+      jobTitles: jobTitles ?? this.jobTitles,
+      location: location ?? this.location,
+      workRangeLocation: workRangeLocation ?? this.workRangeLocation,
+    );
+  }
 }

@@ -44,7 +44,6 @@ class Guest extends User {
             website: '',
             position: '',
           ),
-
         );
 
   @override

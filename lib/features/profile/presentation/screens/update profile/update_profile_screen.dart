@@ -77,7 +77,10 @@ class _UpdateProfileScreenState extends State<UpdateProfileScreen> {
   @override
   void initState() {
     super.initState();
-    _fetchUserData(UserCubit.get(context).user!);
+    final user = UserCubit.get(context).user;
+    if (user != null) {
+      _fetchUserData(user);
+    }
   }
 
   @override
@@ -90,10 +93,12 @@ class _UpdateProfileScreenState extends State<UpdateProfileScreen> {
             AppShowDialog.loading(context);
           }
           if (state is ProfileImageUpdateSuccessfully) {
-            UserCubit.get(context).user!.imageUrl = state.imageUrl;
-            imageWidgetKey.currentState!.image = null;
-            UserCubit.get(context)
-                .updateUser(user: UserCubit.get(context).user!);
+            final user = UserCubit.get(context).user;
+            if (user != null) {
+              user.imageUrl = state.imageUrl;
+              imageWidgetKey.currentState!.image = null;
+              UserCubit.get(context).updateUser(user: user);
+            }
             Navigator.pop(context);
           }
           if (state is ProfileUpdateUserSuccessfully) {
@@ -210,12 +215,14 @@ class _UpdateProfileScreenState extends State<UpdateProfileScreen> {
                             width: double.maxFinite,
                             child: ElevatedButton(
                               onPressed: () {
+                                final user = UserCubit.get(context).user;
+                                if (user == null) return;
+
                                 if (imageWidgetKey.currentState!.image !=
                                     null) {
                                   context.read<ProfileBloc>().add(
                                         SetImageEvent(
-                                          userId:
-                                              UserCubit.get(context).user!.id,
+                                          userId: user.id,
                                           image: imageWidgetKey
                                               .currentState!.image!,
                                         ),
@@ -224,8 +231,7 @@ class _UpdateProfileScreenState extends State<UpdateProfileScreen> {
                                 if (formKey.currentState!.validate()) {
                                   context.read<ProfileBloc>().add(
                                         UpdateUserEvent(
-                                          user: _fetchDataToUser(
-                                              UserCubit.get(context).user!),
+                                          user: _fetchDataToUser(user),
                                         ),
                                       );
                                 }

@@ -57,7 +57,10 @@ class _PersonalInformationScreenState extends State<PersonalInformationScreen> {
   @override
   void initState() {
     super.initState();
-    _prepareData(UserCubit.get(context).user!);
+    final user = UserCubit.get(context).user;
+    if (user != null) {
+      _prepareData(user);
+    }
   }
 
   @override
@@ -103,6 +106,11 @@ class _PersonalInformationScreenState extends State<PersonalInformationScreen> {
                     });
               },
               builder: (context, state) {
+                final user = UserCubit.get(context).user;
+                if (user == null) {
+                  return const Center(child: CircularProgressIndicator());
+                }
+
                 return Form(
                   key: formKey,
                   child: Padding(
@@ -167,10 +175,12 @@ class _PersonalInformationScreenState extends State<PersonalInformationScreen> {
                           ElevatedButton(
                             onPressed: () {
                               if (formKey.currentState!.validate()) {
-                                User user = _featchData();
-                                context
-                                    .read<SignInCubit>()
-                                    .personalInfoEvent(user);
+                                User? updatedUser = _featchData();
+                                if (updatedUser != null) {
+                                  context
+                                      .read<SignInCubit>()
+                                      .personalInfoEvent(updatedUser);
+                                }
                               }
                             },
                             child: Text(S.of(context).next),
@@ -188,7 +198,7 @@ class _PersonalInformationScreenState extends State<PersonalInformationScreen> {
     );
   }
 
-  User _featchData() {
+  User? _featchData() {
     Company company = Company(
       name: companyNameController.text,
       phoneNumber: companyPhoneController.text,
@@ -202,7 +212,9 @@ class _PersonalInformationScreenState extends State<PersonalInformationScreen> {
       twitter: socialTwitterController.text,
     );
     List<String> phoneNumbers = phonesWidgetKey.currentState?.getPhones() ?? [];
-    User user = UserCubit.get(context).user!;
+    User? user = UserCubit.get(context).user;
+    if (user == null) return null;
+
     user = User(
       id: user.id,
       email: user.email,

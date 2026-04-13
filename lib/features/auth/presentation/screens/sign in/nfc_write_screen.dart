@@ -97,11 +97,11 @@ class _NfcWriteScreenState extends State<NfcWriteScreen>
               _nfcIsOpen = isOpen;
             },
             nfcUseState: (nfcUseState, nfcId) {
-              UserState userState = context.read<UserCubit>().state;
-              UserCubit.get(context).user!.nfcList.add(nfcId);
-              context
-                  .read<NfcCubit>()
-                  .authUploadUser(UserCubit.get(context).user!);
+              final user = UserCubit.get(context).user;
+              if (user != null) {
+                user.nfcList.add(nfcId);
+                context.read<NfcCubit>().authUploadUser(user);
+              }
             },
             uploadUserSuccess: () => Navigator.push(
               context,

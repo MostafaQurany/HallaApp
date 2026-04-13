@@ -114,9 +114,6 @@ class _$SocialStateCopyWithImpl<$Res, $Val extends SocialState>
   final $Val _value;
   // ignore: unused_field
   final $Res Function($Val) _then;
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -133,9 +130,6 @@ class __$$InitialImplCopyWithImpl<$Res>
   __$$InitialImplCopyWithImpl(
       _$InitialImpl _value, $Res Function(_$InitialImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -280,9 +274,6 @@ class __$$GoogleLoadingImplCopyWithImpl<$Res>
   __$$GoogleLoadingImplCopyWithImpl(
       _$GoogleLoadingImpl _value, $Res Function(_$GoogleLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -430,8 +421,6 @@ class __$$GoogleSuccessImplCopyWithImpl<$Res>
       _$GoogleSuccessImpl _value, $Res Function(_$GoogleSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -478,9 +467,7 @@ class _$GoogleSuccessImpl implements GoogleSuccess {
   int get hashCode =>
       Object.hash(runtimeType, const DeepCollectionEquality().hash(_userState));
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$GoogleSuccessImplCopyWith<_$GoogleSuccessImpl> get copyWith =>
@@ -596,10 +583,7 @@ abstract class GoogleSuccess implements SocialState {
       _$GoogleSuccessImpl;
 
   Map<String, dynamic> get userState;
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$GoogleSuccessImplCopyWith<_$GoogleSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -621,8 +605,6 @@ class __$$GoogleErrorImplCopyWithImpl<$Res>
       _$GoogleErrorImpl _value, $Res Function(_$GoogleErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -662,9 +644,7 @@ class _$GoogleErrorImpl implements GoogleError {
   @override
   int get hashCode => Object.hash(runtimeType, errorMessage);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$GoogleErrorImplCopyWith<_$GoogleErrorImpl> get copyWith =>
@@ -779,10 +759,7 @@ abstract class GoogleError implements SocialState {
   const factory GoogleError(final String errorMessage) = _$GoogleErrorImpl;
 
   String get errorMessage;
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$GoogleErrorImplCopyWith<_$GoogleErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -801,9 +778,6 @@ class __$$FacebookLoadingImplCopyWithImpl<$Res>
   __$$FacebookLoadingImplCopyWithImpl(
       _$FacebookLoadingImpl _value, $Res Function(_$FacebookLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -951,8 +925,6 @@ class __$$FacebookSuccessImplCopyWithImpl<$Res>
       _$FacebookSuccessImpl _value, $Res Function(_$FacebookSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -999,9 +971,7 @@ class _$FacebookSuccessImpl implements FacebookSuccess {
   int get hashCode =>
       Object.hash(runtimeType, const DeepCollectionEquality().hash(_userState));
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$FacebookSuccessImplCopyWith<_$FacebookSuccessImpl> get copyWith =>
@@ -1118,10 +1088,7 @@ abstract class FacebookSuccess implements SocialState {
       _$FacebookSuccessImpl;
 
   Map<String, dynamic> get userState;
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$FacebookSuccessImplCopyWith<_$FacebookSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1143,8 +1110,6 @@ class __$$FacebookErrorImplCopyWithImpl<$Res>
       _$FacebookErrorImpl _value, $Res Function(_$FacebookErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1184,9 +1149,7 @@ class _$FacebookErrorImpl implements FacebookError {
   @override
   int get hashCode => Object.hash(runtimeType, errorMessage);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$FacebookErrorImplCopyWith<_$FacebookErrorImpl> get copyWith =>
@@ -1301,10 +1264,7 @@ abstract class FacebookError implements SocialState {
   const factory FacebookError(final String errorMessage) = _$FacebookErrorImpl;
 
   String get errorMessage;
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$FacebookErrorImplCopyWith<_$FacebookErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1326,8 +1286,6 @@ class __$$NFCAvailableImplCopyWithImpl<$Res>
       _$NFCAvailableImpl _value, $Res Function(_$NFCAvailableImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1367,9 +1325,7 @@ class _$NFCAvailableImpl implements NFCAvailable {
   @override
   int get hashCode => Object.hash(runtimeType, isAvailable);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$NFCAvailableImplCopyWith<_$NFCAvailableImpl> get copyWith =>
@@ -1484,10 +1440,7 @@ abstract class NFCAvailable implements SocialState {
   const factory NFCAvailable(final bool isAvailable) = _$NFCAvailableImpl;
 
   bool get isAvailable;
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$NFCAvailableImplCopyWith<_$NFCAvailableImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1509,8 +1462,6 @@ class __$$NFCErrorImplCopyWithImpl<$Res>
       _$NFCErrorImpl _value, $Res Function(_$NFCErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1549,9 +1500,7 @@ class _$NFCErrorImpl implements NFCError {
   @override
   int get hashCode => Object.hash(runtimeType, message);
 
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$NFCErrorImplCopyWith<_$NFCErrorImpl> get copyWith =>
@@ -1666,10 +1615,7 @@ abstract class NFCError implements SocialState {
   const factory NFCError(final String message) = _$NFCErrorImpl;
 
   String get message;
-
-  /// Create a copy of SocialState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$NFCErrorImplCopyWith<_$NFCErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

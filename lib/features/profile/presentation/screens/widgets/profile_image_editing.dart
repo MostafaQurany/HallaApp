@@ -38,7 +38,7 @@ class ProfileImageEditingState extends State<ProfileImageEditing> {
                 ),
               )
             : CircleImage(
-                imageUrl: UserCubit.get(context).user!.imageUrl,
+                imageUrl: UserCubit.get(context).user?.imageUrl ?? '',
                 height: 120.w,
                 width: 120.w,
               ),
@@ -93,6 +93,7 @@ class ProfileImageEditingState extends State<ProfileImageEditing> {
         ),
       ],
     );
-    return File(croppedFile!.path);
+    if (croppedFile == null) return null;
+    return File(croppedFile.path);
   }
 }

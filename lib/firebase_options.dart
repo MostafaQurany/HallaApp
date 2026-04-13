@@ -63,8 +63,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '58856844270',
     projectId: 'halla-ca',
     storageBucket: 'halla-ca.appspot.com',
-    androidClientId: '58856844270-b5gbi7nmhrpcao7hhfnced718n5ebvcb.apps.googleusercontent.com',
-    iosClientId: '58856844270-3sv4im9uicuvi86op1fcvrabbcc3vl0i.apps.googleusercontent.com',
+    androidClientId: '58856844270-20677huogop9jugq612s3ok3ima8bmnj.apps.googleusercontent.com',
     iosBundleId: 'com.example.hallaCa',
   );
 

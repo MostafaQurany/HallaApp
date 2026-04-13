@@ -105,15 +105,17 @@ class _ContactCardState extends State<ContactCard>
                       size: 22.sp,
                     ),
                     onPressed: () {
+                      final user = context.read<UserCubit>().user;
+                      if (user == null) return;
                       context.read<NotificationCubit>().sendNotification(
                             MyNotification(
                               title: "Halla",
                               message: "Sending contacts",
                               timestamp: DateTime.now(),
                               data: NotificationData(
-                                notificationId: Uuid().v4(),
+                                notificationId: const Uuid().v4(),
                                 receiverId: widget.contact.id,
-                                senderId: context.read<UserCubit>().user!.id,
+                                senderId: user.id,
                                 type: MyNotificationType.notification,
                               ),
                             ),

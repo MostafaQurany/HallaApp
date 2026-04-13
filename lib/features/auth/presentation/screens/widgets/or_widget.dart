@@ -8,7 +8,7 @@ class OrWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return  Row(
+    return Row(
       children: <Widget>[
         Expanded(
           child: Container(
@@ -44,5 +44,3 @@ class OrWidget extends StatelessWidget {
     );
   }
 }
-
-

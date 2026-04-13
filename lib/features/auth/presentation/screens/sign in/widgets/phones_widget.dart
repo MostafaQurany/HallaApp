@@ -26,10 +26,11 @@ class PhonesWidgetState extends State<PhonesWidget> {
     super.initState();
 
     phonesController[phoneId[0]] = TextEditingController();
-    if (UserCubit.get(context).user!.phones.isNotEmpty) {
-      for (int i = 1; i < UserCubit.get(context).user!.phones.length; i++) {
+    final user = UserCubit.get(context).user;
+    if (user != null && user.phones.isNotEmpty) {
+      for (int i = 0; i < user.phones.length && i < phoneId.length; i++) {
         phonesController[phoneId[i]] =
-            TextEditingController(text: UserCubit.get(context).user!.phones[i]);
+            TextEditingController(text: user.phones[i]);
       }
     }
 

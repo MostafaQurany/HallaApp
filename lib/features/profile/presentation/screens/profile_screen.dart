@@ -29,7 +29,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
   @override
   void initState() {
     super.initState();
-    isGuest = UserCubit.get(context).user!.isGuest;
+    isGuest = UserCubit.get(context).user?.isGuest ?? true;
   }
 
   @override

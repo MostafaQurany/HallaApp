@@ -119,9 +119,7 @@ _initCommon() {
       () => LanguageCubit(),
     )
     ..registerLazySingleton(
-      () => NetworkCubit(
-        serviceLocator(),
-      ),
+      () => NetworkCubit(),
     );
 }
 

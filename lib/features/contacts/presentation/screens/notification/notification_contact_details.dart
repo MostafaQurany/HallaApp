@@ -59,8 +59,10 @@ class NotificationContactDetails extends StatelessWidget {
                           notification.data.contactsId[index],
                         ),
                         onTap: () {
+                          final user = context.read<UserCubit>().user;
+                          if (user == null) return;
                           context.read<ContactCubit>().addContact(
-                                userId: context.read<UserCubit>().user!.id,
+                                userId: user.id,
                                 contactId: notification.data.contactsId[index],
                               );
                         },

@@ -101,7 +101,7 @@ class Contact extends HiveObject {
     return Contact(
         id: Uuid().v4(),
         email: contact.emails.isNotEmpty ? contact.emails.first.address : '',
-        fullName: contact.displayName,
+        fullName: contact.displayName ?? '',
         primePhone:
             contact.phones.isNotEmpty ? contact.phones.first.number : '',
         dateOfBirth: '',

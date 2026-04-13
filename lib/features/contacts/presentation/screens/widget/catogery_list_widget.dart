@@ -17,15 +17,16 @@ class _CatogeryListWidgetState extends State<CatogeryListWidget> {
   Widget build(BuildContext context) {
     return BlocBuilder<UserCubit, UserState>(
       builder: (context, state) {
-        if (UserCubit.get(context).user!.favoriteCategories.isEmpty) {
+        final user = UserCubit.get(context).user;
+        if (user == null) return const SizedBox();
+        if (user.favoriteCategories.isEmpty) {
           selected = 0;
         }
         return SizedBox(
           height: 30,
           child: ListView.builder(
             scrollDirection: Axis.horizontal,
-            itemCount:
-                UserCubit.get(context).user!.favoriteCategories.length + 1,
+            itemCount: user.favoriteCategories.length + 1,
             itemBuilder: (context, index) {
               return GestureDetector(
                 onTap: () {
@@ -48,9 +49,7 @@ class _CatogeryListWidgetState extends State<CatogeryListWidget> {
                     child: index == 0
                         ? const Text('All')
                         : Text(
-                            UserCubit.get(context)
-                                .user!
-                                .favoriteCategories[index - 1],
+                            user.favoriteCategories[index - 1],
                           ),
                   ),
                 ),

@@ -176,9 +176,6 @@ class _$LoginStateCopyWithImpl<$Res, $Val extends LoginState>
   final $Val _value;
   // ignore: unused_field
   final $Res Function($Val) _then;
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -195,9 +192,6 @@ class __$$InitialImplCopyWithImpl<$Res>
   __$$InitialImplCopyWithImpl(
       _$InitialImpl _value, $Res Function(_$InitialImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -404,9 +398,6 @@ class __$$LoginEmailLoadingImplCopyWithImpl<$Res>
   __$$LoginEmailLoadingImplCopyWithImpl(_$LoginEmailLoadingImpl _value,
       $Res Function(_$LoginEmailLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -616,8 +607,6 @@ class __$$LoginEmailErrorImplCopyWithImpl<$Res>
       _$LoginEmailErrorImpl _value, $Res Function(_$LoginEmailErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -656,9 +645,7 @@ class _$LoginEmailErrorImpl implements LoginEmailError {
   @override
   int get hashCode => Object.hash(runtimeType, message);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$LoginEmailErrorImplCopyWith<_$LoginEmailErrorImpl> get copyWith =>
@@ -836,10 +823,7 @@ abstract class LoginEmailError implements LoginState {
   const factory LoginEmailError(final String message) = _$LoginEmailErrorImpl;
 
   String get message;
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$LoginEmailErrorImplCopyWith<_$LoginEmailErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -858,9 +842,6 @@ class __$$LoginEmailSuccessImplCopyWithImpl<$Res>
   __$$LoginEmailSuccessImplCopyWithImpl(_$LoginEmailSuccessImpl _value,
       $Res Function(_$LoginEmailSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -1067,9 +1048,6 @@ class __$$LoginGetOTPLoadingImplCopyWithImpl<$Res>
   __$$LoginGetOTPLoadingImplCopyWithImpl(_$LoginGetOTPLoadingImpl _value,
       $Res Function(_$LoginGetOTPLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -1279,8 +1257,6 @@ class __$$LoginGetOTPErrorImplCopyWithImpl<$Res>
       $Res Function(_$LoginGetOTPErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1319,9 +1295,7 @@ class _$LoginGetOTPErrorImpl implements LoginGetOTPError {
   @override
   int get hashCode => Object.hash(runtimeType, message);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$LoginGetOTPErrorImplCopyWith<_$LoginGetOTPErrorImpl> get copyWith =>
@@ -1499,10 +1473,7 @@ abstract class LoginGetOTPError implements LoginState {
   const factory LoginGetOTPError(final String message) = _$LoginGetOTPErrorImpl;
 
   String get message;
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$LoginGetOTPErrorImplCopyWith<_$LoginGetOTPErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1524,8 +1495,6 @@ class __$$LoginGetOTPSuccessImplCopyWithImpl<$Res>
       $Res Function(_$LoginGetOTPSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1565,9 +1534,7 @@ class _$LoginGetOTPSuccessImpl implements LoginGetOTPSuccess {
   @override
   int get hashCode => Object.hash(runtimeType, verificationId);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$LoginGetOTPSuccessImplCopyWith<_$LoginGetOTPSuccessImpl> get copyWith =>
@@ -1746,10 +1713,7 @@ abstract class LoginGetOTPSuccess implements LoginState {
       _$LoginGetOTPSuccessImpl;
 
   String get verificationId;
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$LoginGetOTPSuccessImplCopyWith<_$LoginGetOTPSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1768,9 +1732,6 @@ class __$$LoginPhoneLoadingImplCopyWithImpl<$Res>
   __$$LoginPhoneLoadingImplCopyWithImpl(_$LoginPhoneLoadingImpl _value,
       $Res Function(_$LoginPhoneLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -1980,8 +1941,6 @@ class __$$LoginPhoneErrorImplCopyWithImpl<$Res>
       _$LoginPhoneErrorImpl _value, $Res Function(_$LoginPhoneErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2020,9 +1979,7 @@ class _$LoginPhoneErrorImpl implements LoginPhoneError {
   @override
   int get hashCode => Object.hash(runtimeType, message);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$LoginPhoneErrorImplCopyWith<_$LoginPhoneErrorImpl> get copyWith =>
@@ -2200,10 +2157,7 @@ abstract class LoginPhoneError implements LoginState {
   const factory LoginPhoneError(final String message) = _$LoginPhoneErrorImpl;
 
   String get message;
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$LoginPhoneErrorImplCopyWith<_$LoginPhoneErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2222,9 +2176,6 @@ class __$$LoginPhoneSuccessImplCopyWithImpl<$Res>
   __$$LoginPhoneSuccessImplCopyWithImpl(_$LoginPhoneSuccessImpl _value,
       $Res Function(_$LoginPhoneSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -2432,9 +2383,6 @@ class __$$ForgotPasswordLoadingImplCopyWithImpl<$Res>
   __$$ForgotPasswordLoadingImplCopyWithImpl(_$ForgotPasswordLoadingImpl _value,
       $Res Function(_$ForgotPasswordLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -2645,8 +2593,6 @@ class __$$ForgotPasswordErrorImplCopyWithImpl<$Res>
       $Res Function(_$ForgotPasswordErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2685,9 +2631,7 @@ class _$ForgotPasswordErrorImpl implements ForgotPasswordError {
   @override
   int get hashCode => Object.hash(runtimeType, message);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$ForgotPasswordErrorImplCopyWith<_$ForgotPasswordErrorImpl> get copyWith =>
@@ -2866,10 +2810,7 @@ abstract class ForgotPasswordError implements LoginState {
       _$ForgotPasswordErrorImpl;
 
   String get message;
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$ForgotPasswordErrorImplCopyWith<_$ForgotPasswordErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2889,9 +2830,6 @@ class __$$ForgotPasswordSuccessImplCopyWithImpl<$Res>
   __$$ForgotPasswordSuccessImplCopyWithImpl(_$ForgotPasswordSuccessImpl _value,
       $Res Function(_$ForgotPasswordSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -3099,9 +3037,6 @@ class __$$GetUserLoadingImplCopyWithImpl<$Res>
   __$$GetUserLoadingImplCopyWithImpl(
       _$GetUserLoadingImpl _value, $Res Function(_$GetUserLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -3311,8 +3246,6 @@ class __$$GetUserErrorImplCopyWithImpl<$Res>
       _$GetUserErrorImpl _value, $Res Function(_$GetUserErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3351,9 +3284,7 @@ class _$GetUserErrorImpl implements GetUserError {
   @override
   int get hashCode => Object.hash(runtimeType, message);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$GetUserErrorImplCopyWith<_$GetUserErrorImpl> get copyWith =>
@@ -3530,10 +3461,7 @@ abstract class GetUserError implements LoginState {
   const factory GetUserError(final String message) = _$GetUserErrorImpl;
 
   String get message;
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$GetUserErrorImplCopyWith<_$GetUserErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3552,9 +3480,6 @@ class __$$GetUserSuccessImplCopyWithImpl<$Res>
   __$$GetUserSuccessImplCopyWithImpl(
       _$GetUserSuccessImpl _value, $Res Function(_$GetUserSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -3761,9 +3686,6 @@ class __$$SendMessageLoadingImplCopyWithImpl<$Res>
   __$$SendMessageLoadingImplCopyWithImpl(_$SendMessageLoadingImpl _value,
       $Res Function(_$SendMessageLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -3973,8 +3895,6 @@ class __$$SendMessageErrorImplCopyWithImpl<$Res>
       $Res Function(_$SendMessageErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4013,9 +3933,7 @@ class _$SendMessageErrorImpl implements SendMessageError {
   @override
   int get hashCode => Object.hash(runtimeType, message);
 
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$SendMessageErrorImplCopyWith<_$SendMessageErrorImpl> get copyWith =>
@@ -4193,10 +4111,7 @@ abstract class SendMessageError implements LoginState {
   const factory SendMessageError(final String message) = _$SendMessageErrorImpl;
 
   String get message;
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$SendMessageErrorImplCopyWith<_$SendMessageErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4215,9 +4130,6 @@ class __$$SendMessageSuccessImplCopyWithImpl<$Res>
   __$$SendMessageSuccessImplCopyWithImpl(_$SendMessageSuccessImpl _value,
       $Res Function(_$SendMessageSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of LoginState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc

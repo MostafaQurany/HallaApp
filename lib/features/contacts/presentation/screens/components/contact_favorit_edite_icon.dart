@@ -33,22 +33,26 @@ class _ContactFavoritEditeIconState extends State<ContactFavoritEditeIcon> {
         ),
       ),
       onSelected: (result) {},
-      itemBuilder: (BuildContext context) => <PopupMenuEntry<String>>[
-        ...UserCubit.get(context).user!.favoriteCategories.map((key) {
-          return PopupMenuItem<String>(
-            value: key,
-            child: Row(
-              children: [
-                if (key == widget.selectedKey) const Icon(Icons.check),
-                SizedBox(
-                  width: 10.w,
-                ),
-                Text(key),
-              ],
-            ),
-          );
-        }),
-      ],
+      itemBuilder: (BuildContext context) {
+        final user = UserCubit.get(context).user;
+        if (user == null) return <PopupMenuEntry<String>>[];
+        return <PopupMenuEntry<String>>[
+          ...user.favoriteCategories.map((key) {
+            return PopupMenuItem<String>(
+              value: key,
+              child: Row(
+                children: [
+                  if (key == widget.selectedKey) const Icon(Icons.check),
+                  SizedBox(
+                    width: 10.w,
+                  ),
+                  Text(key),
+                ],
+              ),
+            );
+          }),
+        ];
+      },
     );
   }
 }

@@ -26,6 +26,7 @@ final class ProfileUpdateUserSuccessfully extends ProfileState {
 
   ProfileUpdateUserSuccessfully({required this.user});
 }
+
 final class ProfileUserUpdateSccessfully extends ProfileState {
   final MyUser.User user;
 

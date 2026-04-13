@@ -15,14 +15,25 @@ class MyBlocObserver extends BlocObserver {
 
   @override
   void onChange(BlocBase bloc, Change change) {
-    super.onChange(bloc, change);
-    print('${_spacer}onChange -- ${bloc.runtimeType}, $change');
+    try {
+      super.onChange(bloc, change);
+      print('${_spacer}onChange -- ${bloc.runtimeType}, $change');
+    } catch (e, s) {
+      print('${_spacer}ERROR IN onChange -- ${bloc.runtimeType}: $e');
+      print(s);
+    }
   }
 
   @override
   void onError(BlocBase bloc, Object error, StackTrace stackTrace) {
-    print('${_spacer}onError -- ${bloc.runtimeType}, $error');
-    super.onError(bloc, error, stackTrace);
+    try {
+      super.onError(bloc, error, stackTrace);
+      print('${_spacer}onError -- ${bloc.runtimeType}, $error');
+      print(stackTrace);
+    } catch (e, s) {
+      print('${_spacer}ERROR IN onError -- ${bloc.runtimeType}: $e');
+      print(s);
+    }
   }
 
   @override

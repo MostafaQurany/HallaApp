@@ -39,7 +39,7 @@ class _SplashScreenState extends State<SplashScreen> {
           (value) => UserCubit.get(context).user,
         );
     if (isConnected) {
-      _checkIfFirstTimeOpen();
+     // _checkIfFirstTimeOpen();
       if (user == null) {
         AppNavigator.navigatePushReplace(context, AuthScreen());
       } else {

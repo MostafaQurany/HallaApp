@@ -33,10 +33,12 @@ class _ContactsScreenState extends State<ContactsScreen> {
   @override
   void initState() {
     super.initState();
-    userId = UserCubit.get(context).user!.id;
+    userId = UserCubit.get(context).user?.id ?? '';
     contactBoxValueListenable =
         Hive.box<List>(AppConstants.contactBox).listenable();
-    ContactCubit.get(context).getOfflineContact(userId: userId);
+    if (userId.isNotEmpty) {
+      ContactCubit.get(context).getOfflineContact(userId: userId);
+    }
   }
 
   @override

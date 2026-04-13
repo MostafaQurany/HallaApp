@@ -5,7 +5,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 part 'company.g.dart';
 
 @HiveType(typeId: 3)
-class Company  extends HiveObject{
+class Company extends HiveObject {
   @HiveField(0)
   String name;
   @HiveField(1)

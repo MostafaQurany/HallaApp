@@ -35,12 +35,15 @@ class UserCubit extends Cubit<UserState> {
     User? user,
   }) async {
     if (user == null) {
+      this.user = null;
       emit(UserInitial());
     } else {
       this.user = user;
       NotificationMessaging.initialize();
-      notificationRepository.updateUserFCMToken(user.id);
-      if (!user.isGuest) addUserToLocal();
+      await notificationRepository.updateUserFCMToken(user.id);
+      if (!user.isGuest) {
+        await addUserToLocal();
+      }
       emit(UserLoggedIn(
         user: user,
       ));
@@ -56,7 +59,11 @@ class UserCubit extends Cubit<UserState> {
   }
 
   Future<void> addUserToLocal() async {
-    await addUserToLocalUsecase(AddUserToLocalUsecaseParams(user: user!));
+    final currentUser = user;
+    if (currentUser != null) {
+      await addUserToLocalUsecase(
+          AddUserToLocalUsecaseParams(user: currentUser));
+    }
   }
 
   Future<void> getUserFromLocal() async {
@@ -72,7 +79,10 @@ class UserCubit extends Cubit<UserState> {
   }
 
   Future<void> deleteUserFromLocal() async {
-    notificationRepository.deleteUserFCMToken(user!.id);
+    final currentUser = user;
+    if (currentUser != null) {
+      await notificationRepository.deleteUserFCMToken(currentUser.id);
+    }
     final res = await deleteUserFromLocalUsecase(NoParams());
     res.fold(
       (l) => updateUser(user: null),

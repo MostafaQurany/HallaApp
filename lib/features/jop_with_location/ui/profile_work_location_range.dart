@@ -3,7 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:halla/core/theme/app_colors.dart';
 
 class ProfileWorkLocationRange extends StatefulWidget {
-  const ProfileWorkLocationRange({Key? key}) : super(key: key);
+  const ProfileWorkLocationRange({super.key});
 
   @override
   State<ProfileWorkLocationRange> createState() =>

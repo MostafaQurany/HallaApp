@@ -28,8 +28,8 @@ if (flutterVersionName == null) {
 
 android {
     namespace = "com.example.halla_ca"
-    compileSdk = 35
-    ndkVersion = "28.0.12674087"
+    compileSdk = 36
+    ndkVersion = "28.0.13004108"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -39,7 +39,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.halla_ca"
-        minSdk = 23
+        minSdkVersion = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutterVersionCode.toInteger()
         versionName = flutterVersionName

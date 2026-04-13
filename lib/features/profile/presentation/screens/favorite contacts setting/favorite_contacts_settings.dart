@@ -48,7 +48,10 @@ class _FavoriteContactsSettingsState extends State<FavoriteContactsSettings> {
           },
           child: BlocBuilder<UserCubit, UserState>(
             builder: (context, state) {
-              User user = UserCubit.get(context).user!;
+              final user = UserCubit.get(context).user;
+              if (user == null) {
+                return const Center(child: CircularProgressIndicator());
+              }
               return ListView(
                 shrinkWrap: true,
                 children: [

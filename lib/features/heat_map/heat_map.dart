@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 
 class HeatMap extends StatelessWidget {
-const HeatMap({Key? key}) : super(key: key);
+  const HeatMap({super.key});
 
-@override
-Widget build(BuildContext context) {
-return Container();
-}
+  @override
+  Widget build(BuildContext context) {
+    return Container();
+  }
 }

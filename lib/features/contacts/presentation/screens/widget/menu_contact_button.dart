@@ -169,9 +169,10 @@ class _MenuContactButtonState extends State<MenuContactButton> {
   }
 
   _syncContacts() async {
-    context
-        .read<ContactCubit>()
-        .getContactListSync(userId: UserCubit.get(context).user!.id);
+    final userId = UserCubit.get(context).user?.id;
+    if (userId != null) {
+      context.read<ContactCubit>().getContactListSync(userId: userId);
+    }
   }
 
   _saveOfflineContacts() async {

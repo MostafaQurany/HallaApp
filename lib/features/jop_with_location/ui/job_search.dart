@@ -5,7 +5,7 @@ import 'package:halla/features/jop_with_location/logic/job_location_cubit.dart';
 import 'package:halla/features/jop_with_location/ui/job_search_par.dart';
 
 class JobSearch extends StatelessWidget {
-  const JobSearch({Key? key}) : super(key: key);
+  const JobSearch({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -18,21 +18,17 @@ class JobSearch extends StatelessWidget {
               final cubit = context.read<JobLocationCubit>();
 
               cubit.searchNearbyUsers(
-                latitude: UserCubit.get(context)
-                    .user!
-                    .location!
-                    .latitude, // Get this dynamically
-                longitude: UserCubit.get(context)
-                    .user!
-                    .location!
-                    .longitude, // Get this dynamically
+                latitude: UserCubit.get(context).user?.location?.latitude ??
+                    0.0, // Get this dynamically
+                longitude: UserCubit.get(context).user?.location?.longitude ??
+                    0.0, // Get this dynamically
                 rangeKm: distance,
                 jobTag: jobTag,
               );
             },
           ),
           const SizedBox(height: 20),
-
+ 
           // Display results
           Expanded(
             child: BlocBuilder<JobLocationCubit, JobLocationState>(
@@ -51,7 +47,7 @@ class JobSearch extends StatelessWidget {
                       final user = state.users[index];
                       return ListTile(
                         title: Text(user.fullName),
-                        subtitle: Text(user.jobTitles!.join(", ")),
+                        subtitle: Text(user.jobTitles?.join(", ") ?? ""),
                         leading: CircleAvatar(child: Text(user.fullName[0])),
                       );
                     },

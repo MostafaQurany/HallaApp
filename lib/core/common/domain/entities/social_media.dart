@@ -15,10 +15,10 @@ class SocialMedia extends HiveObject {
   String twitter;
   @HiveField(4)
   SocialMedia({
-    this.facebook='',
-    this.instagram='',
-    this.linkedin='',
-    this.twitter='',
+    this.facebook = '',
+    this.instagram = '',
+    this.linkedin = '',
+    this.twitter = '',
   });
   @override
   String toString() {

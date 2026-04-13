@@ -3,4 +3,5 @@
     "editor.codeActionsOnSave": {
         "source.fixAll": "explicit",
     },
+    "java.configuration.updateBuildConfiguration": "automatic",
 }

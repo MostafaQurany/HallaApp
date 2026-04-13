@@ -30,7 +30,9 @@ class _ProfileAppBarState extends State<ProfileAppBar> {
   Widget build(BuildContext context) {
     return BlocBuilder<UserCubit, UserState>(
       builder: (context, state) {
-        user = UserCubit.get(context).user!;
+        final currentUser = UserCubit.get(context).user;
+        if (currentUser == null) return const SizedBox();
+        user = currentUser;
         return Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [

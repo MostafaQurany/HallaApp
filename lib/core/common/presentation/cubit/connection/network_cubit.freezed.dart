@@ -84,9 +84,6 @@ class _$NetworkStateCopyWithImpl<$Res, $Val extends NetworkState>
   final $Val _value;
   // ignore: unused_field
   final $Res Function($Val) _then;
-
-  /// Create a copy of NetworkState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -103,9 +100,6 @@ class __$$InitialImplCopyWithImpl<$Res>
   __$$InitialImplCopyWithImpl(
       _$InitialImpl _value, $Res Function(_$InitialImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of NetworkState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -223,8 +217,6 @@ class __$$BeggingConnectionImplCopyWithImpl<$Res>
       $Res Function(_$BeggingConnectionImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of NetworkState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -264,9 +256,7 @@ class _$BeggingConnectionImpl implements BeggingConnection {
   @override
   int get hashCode => Object.hash(runtimeType, isConnected);
 
-  /// Create a copy of NetworkState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$BeggingConnectionImplCopyWith<_$BeggingConnectionImpl> get copyWith =>
@@ -353,10 +343,7 @@ abstract class BeggingConnection implements NetworkState {
       _$BeggingConnectionImpl;
 
   bool get isConnected;
-
-  /// Create a copy of NetworkState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$BeggingConnectionImplCopyWith<_$BeggingConnectionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -375,9 +362,6 @@ class __$$DisconnectedImplCopyWithImpl<$Res>
   __$$DisconnectedImplCopyWithImpl(
       _$DisconnectedImpl _value, $Res Function(_$DisconnectedImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of NetworkState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -492,9 +476,6 @@ class __$$ConnectedImplCopyWithImpl<$Res>
   __$$ConnectedImplCopyWithImpl(
       _$ConnectedImpl _value, $Res Function(_$ConnectedImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of NetworkState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc

@@ -103,9 +103,6 @@ class _$GuestStateCopyWithImpl<$Res, $Val extends GuestState>
   final $Val _value;
   // ignore: unused_field
   final $Res Function($Val) _then;
-
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -122,9 +119,6 @@ class __$$InitialImplCopyWithImpl<$Res>
   __$$InitialImplCopyWithImpl(
       _$InitialImpl _value, $Res Function(_$InitialImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -258,9 +252,6 @@ class __$$LoadingImplCopyWithImpl<$Res>
   __$$LoadingImplCopyWithImpl(
       _$LoadingImpl _value, $Res Function(_$LoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -397,8 +388,6 @@ class __$$ErrorImplCopyWithImpl<$Res>
       _$ErrorImpl _value, $Res Function(_$ErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -437,9 +426,7 @@ class _$ErrorImpl implements Error {
   @override
   int get hashCode => Object.hash(runtimeType, error);
 
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$ErrorImplCopyWith<_$ErrorImpl> get copyWith =>
@@ -543,10 +530,7 @@ abstract class Error implements GuestState {
   const factory Error(final String error) = _$ErrorImpl;
 
   String get error;
-
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$ErrorImplCopyWith<_$ErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -565,9 +549,6 @@ class __$$DeleteGuestSuccessImplCopyWithImpl<$Res>
   __$$DeleteGuestSuccessImplCopyWithImpl(_$DeleteGuestSuccessImpl _value,
       $Res Function(_$DeleteGuestSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -702,9 +683,6 @@ class __$$CreateNewGuestSuccessImplCopyWithImpl<$Res>
   __$$CreateNewGuestSuccessImplCopyWithImpl(_$CreateNewGuestSuccessImpl _value,
       $Res Function(_$CreateNewGuestSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -842,8 +820,6 @@ class __$$LoginGuestSuccessImplCopyWithImpl<$Res>
       $Res Function(_$LoginGuestSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -882,9 +858,7 @@ class _$LoginGuestSuccessImpl implements LoginGuestSuccess {
   @override
   int get hashCode => Object.hash(runtimeType, guest);
 
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$LoginGuestSuccessImplCopyWith<_$LoginGuestSuccessImpl> get copyWith =>
@@ -989,10 +963,7 @@ abstract class LoginGuestSuccess implements GuestState {
   const factory LoginGuestSuccess(final Guest guest) = _$LoginGuestSuccessImpl;
 
   Guest get guest;
-
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$LoginGuestSuccessImplCopyWith<_$LoginGuestSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1014,8 +985,6 @@ class __$$IsUpdateGuestSuccessImplCopyWithImpl<$Res>
       $Res Function(_$IsUpdateGuestSuccessImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1054,9 +1023,7 @@ class _$IsUpdateGuestSuccessImpl implements IsUpdateGuestSuccess {
   @override
   int get hashCode => Object.hash(runtimeType, guest);
 
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$IsUpdateGuestSuccessImplCopyWith<_$IsUpdateGuestSuccessImpl>
@@ -1163,10 +1130,7 @@ abstract class IsUpdateGuestSuccess implements GuestState {
       _$IsUpdateGuestSuccessImpl;
 
   Guest get guest;
-
-  /// Create a copy of GuestState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$IsUpdateGuestSuccessImplCopyWith<_$IsUpdateGuestSuccessImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

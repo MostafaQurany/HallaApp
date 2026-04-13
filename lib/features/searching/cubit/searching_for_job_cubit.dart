@@ -1,4 +1,4 @@
-import 'package:bloc/bloc.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:halla/core/common/domain/entities/user.dart';
 import 'package:halla/features/searching/repo/searching_repo.dart';

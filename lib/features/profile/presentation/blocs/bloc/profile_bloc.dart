@@ -6,7 +6,6 @@ import 'package:google_sign_in/google_sign_in.dart';
 import 'package:halla/core/common/domain/entities/user.dart' as MyUser;
 import 'package:halla/core/common/domain/usecase/upload_user_usecase.dart';
 import 'package:halla/core/common/presentation/cubit/user/user_cubit.dart';
-import 'package:halla/core/notification/repositories/notification_repositories.dart';
 import 'package:halla/features/profile/domain/usecases/get_image_url_usecase.dart';
 import 'package:halla/features/profile/domain/usecases/set_image_url_usecase.dart';
 import 'package:meta/meta.dart';

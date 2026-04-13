@@ -198,10 +198,13 @@ class _FirstTimeContactsBodyState extends State<FirstTimeContactsBody> {
   }
 
   void _addContacts() {
-    context.read<SignInCubit>().addFirstTimeContactList(
-          userId: UserCubit.get(context).user!.id,
-          contactIdsList: contactSelectedIds,
-        );
+    final user = UserCubit.get(context).user;
+    if (user != null) {
+      context.read<SignInCubit>().addFirstTimeContactList(
+            userId: user.id,
+            contactIdsList: contactSelectedIds,
+          );
+    }
   }
 
   List<Contact> _filterContacts(String searchText) {

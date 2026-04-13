@@ -87,7 +87,7 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
 
   @override
   Widget build(BuildContext context) {
-    final InputDecorationTheme theme = Theme.of(context).inputDecorationTheme;
+    InputDecorationThemeData theme = Theme.of(context).inputDecorationTheme;
 
     return Stack(
       children: [

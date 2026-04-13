@@ -119,9 +119,6 @@ class _$NfcStateCopyWithImpl<$Res, $Val extends NfcState>
   final $Val _value;
   // ignore: unused_field
   final $Res Function($Val) _then;
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -138,9 +135,6 @@ class __$$InitialImplCopyWithImpl<$Res>
   __$$InitialImplCopyWithImpl(
       _$InitialImpl _value, $Res Function(_$InitialImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -294,8 +288,6 @@ class __$$NFCAvailableImplCopyWithImpl<$Res>
       _$NFCAvailableImpl _value, $Res Function(_$NFCAvailableImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -335,9 +327,7 @@ class _$NFCAvailableImpl implements NFCAvailable {
   @override
   int get hashCode => Object.hash(runtimeType, isAvailable);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$NFCAvailableImplCopyWith<_$NFCAvailableImpl> get copyWith =>
@@ -458,10 +448,7 @@ abstract class NFCAvailable implements NfcState {
   const factory NFCAvailable(final bool isAvailable) = _$NFCAvailableImpl;
 
   bool get isAvailable;
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$NFCAvailableImplCopyWith<_$NFCAvailableImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -480,9 +467,6 @@ class __$$NfcLoadingImplCopyWithImpl<$Res>
   __$$NfcLoadingImplCopyWithImpl(
       _$NfcLoadingImpl _value, $Res Function(_$NfcLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -636,8 +620,6 @@ class __$$NFCErrorImplCopyWithImpl<$Res>
       _$NFCErrorImpl _value, $Res Function(_$NFCErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -676,9 +658,7 @@ class _$NFCErrorImpl implements NFCError {
   @override
   int get hashCode => Object.hash(runtimeType, error);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$NFCErrorImplCopyWith<_$NFCErrorImpl> get copyWith =>
@@ -799,10 +779,7 @@ abstract class NFCError implements NfcState {
   const factory NFCError(final String error) = _$NFCErrorImpl;
 
   String get error;
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$NFCErrorImplCopyWith<_$NFCErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -824,8 +801,6 @@ class __$$NFCStateImplCopyWithImpl<$Res>
       _$NFCStateImpl _value, $Res Function(_$NFCStateImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -864,9 +839,7 @@ class _$NFCStateImpl implements NFCState {
   @override
   int get hashCode => Object.hash(runtimeType, isOpen);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$NFCStateImplCopyWith<_$NFCStateImpl> get copyWith =>
@@ -987,10 +960,7 @@ abstract class NFCState implements NfcState {
   const factory NFCState(final bool isOpen) = _$NFCStateImpl;
 
   bool get isOpen;
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$NFCStateImplCopyWith<_$NFCStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1012,8 +982,6 @@ class __$$NFCUseStateImplCopyWithImpl<$Res>
       _$NFCUseStateImpl _value, $Res Function(_$NFCUseStateImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1061,9 +1029,7 @@ class _$NFCUseStateImpl implements NFCUseState {
   @override
   int get hashCode => Object.hash(runtimeType, nfcUseState, nfcId);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$NFCUseStateImplCopyWith<_$NFCUseStateImpl> get copyWith =>
@@ -1186,10 +1152,7 @@ abstract class NFCUseState implements NfcState {
 
   NfcUse get nfcUseState;
   String get nfcId;
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$NFCUseStateImplCopyWith<_$NFCUseStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1211,8 +1174,6 @@ class __$$NFCReadNfcImplCopyWithImpl<$Res>
       _$NFCReadNfcImpl _value, $Res Function(_$NFCReadNfcImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1252,9 +1213,7 @@ class _$NFCReadNfcImpl implements NFCReadNfc {
   @override
   int get hashCode => Object.hash(runtimeType, nfcMessage);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$NFCReadNfcImplCopyWith<_$NFCReadNfcImpl> get copyWith =>
@@ -1375,10 +1334,7 @@ abstract class NFCReadNfc implements NfcState {
   const factory NFCReadNfc(final NfcMessage nfcMessage) = _$NFCReadNfcImpl;
 
   NfcMessage get nfcMessage;
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$NFCReadNfcImplCopyWith<_$NFCReadNfcImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1397,9 +1353,6 @@ class __$$UploadUserLoadingImplCopyWithImpl<$Res>
   __$$UploadUserLoadingImplCopyWithImpl(_$UploadUserLoadingImpl _value,
       $Res Function(_$UploadUserLoadingImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc
@@ -1553,8 +1506,6 @@ class __$$UploadUserErrorImplCopyWithImpl<$Res>
       _$UploadUserErrorImpl _value, $Res Function(_$UploadUserErrorImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1593,9 +1544,7 @@ class _$UploadUserErrorImpl implements UploadUserError {
   @override
   int get hashCode => Object.hash(runtimeType, message);
 
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$UploadUserErrorImplCopyWith<_$UploadUserErrorImpl> get copyWith =>
@@ -1717,10 +1666,7 @@ abstract class UploadUserError implements NfcState {
   const factory UploadUserError(final String message) = _$UploadUserErrorImpl;
 
   String get message;
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$UploadUserErrorImplCopyWith<_$UploadUserErrorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1739,9 +1685,6 @@ class __$$UploadUserSuccessImplCopyWithImpl<$Res>
   __$$UploadUserSuccessImplCopyWithImpl(_$UploadUserSuccessImpl _value,
       $Res Function(_$UploadUserSuccessImpl) _then)
       : super(_value, _then);
-
-  /// Create a copy of NfcState
-  /// with the given fields replaced by the non-null parameter values.
 }
 
 /// @nodoc

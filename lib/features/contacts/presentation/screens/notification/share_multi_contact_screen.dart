@@ -29,7 +29,7 @@ class _ShareMultiContactScreenState extends State<ShareMultiContactScreen> {
   @override
   void initState() {
     super.initState();
-    userId = UserCubit.get(context).user!.id;
+    userId = UserCubit.get(context).user?.id ?? '';
     contactSelectIds = {};
     contactBoxValueListenable =
         Hive.box<List>(AppConstants.contactBox).listenable();

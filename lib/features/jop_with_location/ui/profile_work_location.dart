@@ -14,7 +14,7 @@ class ProfileWorkLocation extends StatefulWidget {
 
 class ProfileWorkLocationState extends State<ProfileWorkLocation> {
   late GeoPoint userLocation;
-  TextEditingController locationController = new TextEditingController();
+  TextEditingController locationController = TextEditingController();
 
   @override
   void initState() {

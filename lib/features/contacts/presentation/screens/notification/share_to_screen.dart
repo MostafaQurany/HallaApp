@@ -35,7 +35,7 @@ class _ShareToScreenState extends State<ShareToScreen> {
   @override
   void initState() {
     super.initState();
-    userId = UserCubit.get(context).user!.id;
+    userId = UserCubit.get(context).user?.id ?? '';
     contactBoxValueListenable =
         Hive.box<List>(AppConstants.contactBox).listenable();
   }
@@ -174,6 +174,8 @@ class _ShareToScreenState extends State<ShareToScreen> {
               onPressed: contactsShareTo.isEmpty
                   ? null
                   : () {
+                      final user = UserCubit.get(context).user;
+                      if (user == null) return;
                       for (var receiverId in contactsShareTo) {
                         context.read<NotificationCubit>().sendNotification(
                               MyNotification(
@@ -181,9 +183,9 @@ class _ShareToScreenState extends State<ShareToScreen> {
                                 message:
                                     "You have new contact, Do you want to add them ?",
                                 data: NotificationData(
-                                  notificationId: Uuid().v4(),
+                                  notificationId: const Uuid().v4(),
                                   receiverId: receiverId,
-                                  senderId: UserCubit.get(context).user!.id,
+                                  senderId: user.id,
                                   type: MyNotificationType.contact,
                                   contactsId: widget.contactSelectIds.toList(),
                                 ),

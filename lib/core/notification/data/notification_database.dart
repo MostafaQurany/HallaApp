@@ -66,7 +66,7 @@ class NotificationDatabaseImpl extends NotificationDatabase {
         .limit(10)
         .snapshots()
         .map((snapshot) {
-      print(snapshot.docs.first.data());
+      if (snapshot.docs.isEmpty) return [];
       return snapshot.docs.map((doc) {
         return MyNotification.fromMap(doc.data());
       }).toList();
@@ -145,7 +145,10 @@ class NotificationDatabaseImpl extends NotificationDatabase {
           .doc(userId)
           .get();
 
-      Map<String, dynamic> fcmTokens = userDocSnap.data()!["fcmToken"] ?? {};
+      final data = userDocSnap.data();
+      if (data == null) return;
+
+      Map<String, dynamic> fcmTokens = data["fcmToken"] ?? {};
       fcmTokens[await AppConstants.getMacAddress()] =
           await FirebaseMessaging.instance.getToken() ?? '';
       userDocSnap.reference.update({
@@ -153,9 +156,12 @@ class NotificationDatabaseImpl extends NotificationDatabase {
       });
       _fcmTokenSubscription = FirebaseMessaging.instance.onTokenRefresh.listen(
         (event) async {
-          fcmTokens[await AppConstants.getMacAddress()] = event;
+          final currentData = (await userDocSnap.reference.get()).data();
+          if (currentData == null) return;
+          Map<String, dynamic> currentTokens = currentData["fcmToken"] ?? {};
+          currentTokens[await AppConstants.getMacAddress()] = event;
           userDocSnap.reference.update({
-            'fcmToken': fcmTokens,
+            'fcmToken': currentTokens,
           });
         },
       );
@@ -173,10 +179,12 @@ class NotificationDatabaseImpl extends NotificationDatabase {
           .doc(userId)
           .get();
 
-      Map<String, dynamic> userData = userDocSnap.data()!;
-      userData['fcmToken'].remove(await AppConstants.getMacAddress()) ?? {};
+      final userData = userDocSnap.data();
+      if (userData == null) return;
+      Map<String, dynamic> fcmTokens = userData['fcmToken'] ?? {};
+      fcmTokens.remove(await AppConstants.getMacAddress());
       userDocSnap.reference.update({
-        'fcmToken': userData['fcmToken'],
+        'fcmToken': fcmTokens,
       });
       _fcmTokenSubscription?.cancel();
     } catch (e) {

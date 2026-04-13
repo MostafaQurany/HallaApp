@@ -26,9 +26,20 @@ class FavoriteCategoriesItem extends StatelessWidget {
         ),
         IconButton(
           onPressed: () {
-            UserCubit.get(context).user!.favoriteCategories.remove(entry);
+            final user = UserCubit.get(context).user;
+            if (user == null) return;
+            
+            // Create a new list for updated categories
+            final updatedCategories = List<String>.from(user.favoriteCategories)
+              ..remove(entry);
+            
+            // Create updated user object
+            final updatedUser = user.copyWith(
+              favoriteCategories: updatedCategories,
+            );
+
             context.read<ProfileBloc>().add(
-                  UpdateUserEvent(user: UserCubit.get(context).user!),
+                  UpdateUserEvent(user: updatedUser),
                 );
           },
           icon: Icon(

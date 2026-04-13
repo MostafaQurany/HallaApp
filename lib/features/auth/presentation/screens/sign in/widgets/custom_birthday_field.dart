@@ -8,8 +8,7 @@ class BirthdayPickerTextField extends StatefulWidget {
   const BirthdayPickerTextField({super.key, required this.controller});
 
   @override
-  BirthdayPickerTextFieldState createState() =>
-      BirthdayPickerTextFieldState();
+  BirthdayPickerTextFieldState createState() => BirthdayPickerTextFieldState();
 }
 
 class BirthdayPickerTextFieldState extends State<BirthdayPickerTextField> {

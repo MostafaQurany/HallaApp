@@ -23,7 +23,7 @@ class ShowGuestPinCode extends StatelessWidget {
                 S
                     .of(context)
                     .welcomeToHallayourPincodeForLoginIsStateuserpincodekeepItSecure(
-                        state.user!.pinCode),
+                        state.user?.pinCode ?? ''),
                 style: Theme.of(context).textTheme.bodyLarge,
               ),
               ElevatedButton(

@@ -9,15 +9,15 @@ class RegisterButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ElevatedButton(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: AppColors.transparent,
-        foregroundColor: AppColors.primary,
-        shadowColor: AppColors.transparent,
-        side: BorderSide(color: AppColors.primary),
-      ),
-      onPressed: () {
-       AppNavigator. navigatePush(context, const SignScreen());
-      },
-      child: Text(S.of(context).registerNow),
-    );
+        style: ElevatedButton.styleFrom(
+          backgroundColor: AppColors.transparent,
+          foregroundColor: AppColors.primary,
+          shadowColor: AppColors.transparent,
+          side: BorderSide(color: AppColors.primary),
+        ),
+        onPressed: () {
+          AppNavigator.navigatePush(context, const SignScreen());
+        },
+        child: Text(S.of(context).registerNow),
+      );
 }

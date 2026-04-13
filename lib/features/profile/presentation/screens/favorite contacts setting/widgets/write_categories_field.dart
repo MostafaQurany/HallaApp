@@ -56,10 +56,9 @@ class _WriteCategoriesFieldState extends State<WriteCategoriesField> {
               hintText: S.of(context).categorie,
               prefixIcon: Icons.contacts_outlined,
               validate: (value) {
-                if (UserCubit.get(context)
-                    .user!
-                    .favoriteCategories
-                    .contains(value)) {
+                final user = UserCubit.get(context).user;
+                if (user == null) return null;
+                if (user.favoriteCategories.contains(value)) {
                   return S.of(context).thisTitleIsAlreadyAdded;
                 }
                 return null;
@@ -76,16 +75,20 @@ class _WriteCategoriesFieldState extends State<WriteCategoriesField> {
             child: Text(S.of(context).add),
             onPressed: () {
               if (formKey.currentState!.validate()) {
-                // Update user categories in UserCubit
-                List<String> updatedCategories =
-                    List.from(UserCubit.get(context).user!.favoriteCategories)
-                      ..add(controller.text.trim());
-                UserCubit.get(context).user!.favoriteCategories =
-                    updatedCategories;
+                final user = UserCubit.get(context).user;
+                if (user == null) return;
+
+                // Create a new list for updated categories
+                List<String> updatedCategories = List.from(user.favoriteCategories)
+                  ..add(controller.text.trim());
+
+                // Create updated user object
+                final updatedUser = user.copyWith(
+                  favoriteCategories: updatedCategories,
+                );
+
                 // Dispatch event to update user profile
-                context
-                    .read<ProfileBloc>()
-                    .add(UpdateUserEvent(user: UserCubit.get(context).user!));
+                context.read<ProfileBloc>().add(UpdateUserEvent(user: updatedUser));
                 Navigator.of(context).pop();
               }
             },
